@@ -1,0 +1,7 @@
+﻿.zai-section { padding: 8px; font-size: 12px; }
+.zai-drop { border: 2px dashed var(--color-border, #aaa); border-radius: 8px; padding: 18px 10px; text-align: center; color: var(--color-text-secondary, #666); background: var(--color-background, #fff); outline: none; }
+.zai-drop:focus, .zai-dragover { border-color: #3b82f6; background: rgba(59,130,246,.08); color: var(--color-text, #111); }
+.zai-actions { display: flex; gap: 6px; margin: 8px 0; flex-wrap: wrap; }
+.zai-button { padding: 3px 8px; border-radius: 4px; border: 1px solid var(--color-border, #aaa); background: var(--color-button-background, #f6f6f6); cursor: pointer; }
+.zai-output { box-sizing: border-box; width: 100%; min-height: 120px; resize: vertical; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12px; }
+.zai-status { margin-top: 6px; color: var(--color-text-secondary, #666); line-height: 1.4; }

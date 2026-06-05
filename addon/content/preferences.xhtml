@@ -1,0 +1,37 @@
+﻿<linkset>
+  <html:link rel="localization" href="__addonRef__-preferences.ftl" />
+</linkset>
+<vbox id="zotero-prefpane-__addonRef__" onload="Zotero.__addonInstance__.hooks.onPrefsEvent('load', { window })">
+  <groupbox>
+    <label><html:h2 data-l10n-id="pref-title"></html:h2></label>
+
+    <hbox align="center">
+      <html:label for="zotero-prefpane-__addonRef__-baseURL" data-l10n-id="pref-base-url" style="min-width: 8em"></html:label>
+      <html:input id="zotero-prefpane-__addonRef__-baseURL" type="text" style="width: 42em" />
+    </hbox>
+
+    <hbox align="center">
+      <html:label for="zotero-prefpane-__addonRef__-apiKey" data-l10n-id="pref-api-key" style="min-width: 8em"></html:label>
+      <html:input id="zotero-prefpane-__addonRef__-apiKey" type="password" style="width: 42em" />
+    </hbox>
+
+    <hbox align="center">
+      <html:label for="zotero-prefpane-__addonRef__-model" data-l10n-id="pref-model" style="min-width: 8em"></html:label>
+      <html:input id="zotero-prefpane-__addonRef__-model" list="zotero-ailatex-models" type="text" style="width: 42em" />
+      <html:datalist id="zotero-ailatex-models">
+        <html:option value="gpt-5.5" />
+        <html:option value="gpt-4o" />
+        <html:option value="gpt-4.1-mini" />
+        <html:option value="gemini-2.5-flash" />
+      </html:datalist>
+    </hbox>
+
+    <vbox>
+      <html:label for="zotero-prefpane-__addonRef__-prompt" data-l10n-id="pref-prompt"></html:label>
+      <html:textarea id="zotero-prefpane-__addonRef__-prompt" rows="7" style="width: 42em" />
+    </vbox>
+  </groupbox>
+</vbox>
+<vbox>
+  <html:p data-l10n-id="pref-help"></html:p>
+</vbox>
